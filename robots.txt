@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rockpubgm.github.io/GameVerse/sitemap.xml
