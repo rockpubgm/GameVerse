@@ -6,3 +6,30 @@
     padding-left: 12px;
     text-shadow: 0 0 8px rgba(57, 255, 136, 0.3);
 }
+/* GameVerse homepage logo animation */
+.home-nav {
+  justify-content: center;
+}
+
+.home-nav .brand {
+  margin: 0 auto;
+}
+
+.home-nav .brand span {
+  animation: gameverseGlow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes gameverseGlow {
+  from {
+    text-shadow: 0 0 3px #00ff66;
+  }
+  to {
+    text-shadow: 0 0 12px #00ff66, 0 0 22px #00ff66;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-nav .brand span {
+    animation: none;
+  }
+}
